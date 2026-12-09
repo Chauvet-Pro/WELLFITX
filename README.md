@@ -2,6 +2,9 @@
 
 ## Software Versions
 
+[V1.00.002 - WELL Fit X](https://github.com/Chauvet-Pro/WELLFITX/blob/e3a63d2e83eb0fc602033c6e7f6cccadc740932a/firmware/V1.00.002.zip)
+- Activates NFC functions, updates display to new chauvet standards
+
 [V1.0.6 - WELL FIT X](https://github.com/Chauvet-Pro/WELLFITX/blob/c3b0df3190d267ea9dca4d9ecc220e5307892023/firmware/V1.0.6.zip)
 - 20% improvement on output across all battery modes
 
